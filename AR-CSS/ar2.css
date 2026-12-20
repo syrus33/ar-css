@@ -1437,83 +1437,42 @@ outline: 0;
 }
 
 
-/* =========================================================
-   MODERN LIGHT THEME OVERRIDES - based on supplied reference
-   Original rules retained above for site compatibility.
-   ========================================================= */
-:root {
-  --page: #edf3f4;
-  --surface: #ffffff;
-  --header-soft: #f3f7f8;
-  --line: #e4ebee;
-  --ink: #344b58;
-  --muted: #83959f;
-  --green: #18875b;
-  --orange: #b94f12;
-}
-html { background: var(--page); }
-body { background: var(--page); color: var(--ink); font-family: Arial, Helvetica, sans-serif; font-size: 10pt; margin: 0; }
+/* LIGHT THEME V2: COLOUR-ONLY OVERRIDES.
+   Original layout, header, navigation, sizes and icon paths retained. */
+html, body { background-color: #edf3f4; color: #344b58; }
+#wrapper, #validcode { background-color: #edf3f4; }
+/* Remove only the old content background texture, not its sizing. */
+#content { background: #edf3f4; }
+#footer { color: #526a75; }
 a { color: #365464; }
-a:hover { color: #168b92; text-decoration: none; }
-#wrapper { width: min(1200px, 98%); background: transparent; margin: 0 auto; }
-#content { box-sizing: border-box; width: 100%; background: transparent; padding: 22px 12px 35px; overflow: visible; }
-/* Keep the site's image-based header at its native size. */
-#header { max-width: 100%; }
-#footer { max-width: 100%; background-color: transparent; color: var(--muted); }
-.thin, .widethin { width: 100% !important; max-width: 1180px; box-sizing: border-box; }
-#userinfo { max-width: 100%; }
-#menu { max-width: 100%; }
+a:hover { color: #138b92; }
+/* Header text stays light against the original graphical header. */
+#menu ul li a, #menu ul li a:hover, #userinfo, #userinfo a { color: #fff; }
 .box, .box2, .box_seedbox, .box_renew, #ft_container {
-  background: var(--surface); border: 1px solid var(--line); border-radius: 9px;
+  background-color: #fff; border-color: #dce5e9;
 }
-.head, .colhead, .colhead_dark, #index .head, #index .colhead {
-  background: var(--header-soft); color: #637984; border-color: var(--line);
+.box, .box2, .box_seedbox, .box_renew { border-radius: 6px; }
+.head, .colhead, .colhead_dark {
+  background: #f2f6f7; color: #617985; border-color: #dce5e9;
 }
-.head a, .colhead a, .colhead_dark a, #index .colhead_dark a { color: #48616d; }
-table { background: var(--surface); border: 1px solid var(--line); border-collapse: separate; border-spacing: 0; padding: 0; }
-tr, tr.rowa, tr.rowb { background: var(--surface); color: var(--ink); border: 0; }
-td, th { border: 0; border-bottom: 1px solid #edf1f3; padding: 9px 8px; }
-tr.colhead td, tr.colhead th, tr.colhead_dark td, tr.colhead_dark th {
-  background: var(--header-soft); color: #637984; font-size: 9px;
-  text-transform: uppercase; letter-spacing: .06em; font-weight: 700;
-}
-.torrent_table { border-radius: 11px; overflow: hidden; box-shadow: 0 2px 8px rgba(35,60,70,.035); }
+.head a, .colhead a, .colhead_dark a { color: #425d6b; }
+#index .head, #index .colhead { background: #f2f6f7; color: #617985; }
+#index .colhead_dark a { color: #425d6b; }
+table { background: #fff; border-color: #dce5e9; }
+tr, tr.rowa, tr.rowb { background: #fff; color: #344b58; border-color: #e5ecef; }
+td, th { border-color: #e5ecef; }
 .torrent_table tr.group, .torrent_table tr.group_torrent, .torrent_table tr.torrent { background: #fff; }
-.torrent_table tr:hover:not(.colhead):not(.colhead_dark) { background: #f5fafb; }
-.torrent_table tr:hover:not(.colhead):not(.colhead_dark) td { background: transparent; }
-.torrent_table td { border-bottom: 1px solid var(--line); vertical-align: middle; }
-.torrent_table td.big_info { text-align: left; line-height: 1.4; }
-.torrent_table .tags, .tags, .tags a { color: var(--muted); font-size: 10px; }
-.torrent_table td.center { margin-bottom: 0; }
-strong.torrent_label.tl_free { background: #fff3d9; color: #9d6618; border: 1px solid #f2dba6; border-radius: 4px; padding: 2px 5px; font-size: 9px; }
-strong.torrent_label.tl_notice { background: #fff3d9; color: #9d6618; border: 1px solid #f2dba6; border-radius: 4px; }
-strong.torrent_label.tl_snatched { background: #e0f3e9; color: var(--green); border-radius: 5px; }
-.torrent_table a[href*="download"], .torrent_table a[title*="Download"] {
-  display: inline-block; background: #e2f5eb; color: var(--green);
-  border-radius: 6px; padding: 5px 7px;
-}
-input[type="text"], input[type="search"], textarea, select {
-  background: #fff; color: var(--ink); border: 1px solid #d8e3e7;
-  border-radius: 6px; padding: 6px 8px; box-sizing: border-box;
-}
-input[type="button"], input[type="submit"], button {
-  background: #fff; color: var(--ink); border: 1px solid #d8e3e7;
-  border-radius: 6px; padding: 7px 11px; cursor: pointer;
-}
-input[type="button"]:hover, input[type="submit"]:hover, button:hover { background: #f0f7f7; }
-.linkbox { color: var(--muted); }
-.linkbox a { display: inline-block; padding: 5px 8px; border: 1px solid var(--line); border-radius: 5px; background: #fff; margin: 2px; }
-#torrents .linkbox strong, #requests .linkbox strong { color: var(--orange); }
-#torrents .linkbox a strong, #requests .linkbox a strong { color: var(--ink); text-decoration: none; }
+.torrent_table tr:hover:not(.colhead):not(.colhead_dark) { background: #f3f9fa; }
+.torrent_table td { border-bottom: 1px solid #e9eff1; }
+.torrent_table .tags, .tags, .tags a { color: #83959f; }
+strong.torrent_label.tl_free { background: #fff3d9; color: #9d6618; border-radius: 3px; padding: 1px 3px; }
+strong.torrent_label.tl_notice { background: #fff3d9; color: #9d6618; }
+strong.torrent_label.tl_snatched { background: #e0f3e9; color: #18875b; }
+input[type="text"], textarea, select { background: #fff; border-color: #d5e1e5; color: #344b58; border-radius: 4px; }
+input[type="button"], input[type="submit"] { background: #fff; border-color: #d5e1e5; color: #344b58; }
 #index ul.stats.nobullet, #content > div > div.sidebar > div:nth-child(3) > div.pad {
-  background: #fff; color: var(--ink); border-color: var(--line);
+  background: #fff; color: #344b58; border-color: #dce5e9;
 }
 #index ul.stats.nobullet a { color: #365464; }
-blockquote { border-left-color: #a7c8c7; background: #f5f9fa; }
-.autocomplete-suggestions { background: #fff; color: var(--ink); border: 1px solid var(--line); }
-:focus-visible { outline: 2px solid #208f9b; outline-offset: 2px; }
-@media (max-width: 800px) {
-  #content { padding: 12px 6px; overflow-x: auto; }
-  #wrapper { width: 100%; }
-  .torrent_table { min-width: 720px; }
-}
+blockquote { border-left-color: #a7c8c7; }
+.autocomplete-suggestions { background: #fff; }
