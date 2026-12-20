@@ -1,0 +1,161 @@
+/* ==========================================
+   AR-CSS MODERN LIGHT THEME
+   ========================================== */
+
+/* PAGE BACKGROUND */
+html,
+body {
+    background: #edf3f4 !important;
+    color: #344854 !important;
+    font-family: Arial, Helvetica, sans-serif !important;
+    font-size: 13px;
+}
+
+/* MAIN CONTENT AREA */
+#content,
+.content,
+#main,
+.main,
+.container {
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* TORRENT TABLE */
+table {
+    background: #ffffff !important;
+    border-collapse: separate !important;
+    border-spacing: 0 !important;
+    border: 1px solid #dce5e8 !important;
+    border-radius: 12px !important;
+    overflow: hidden;
+    width: 100%;
+}
+
+/* TABLE HEADER */
+thead,
+thead tr,
+th {
+    background: #f4f7f8 !important;
+    color: #667983 !important;
+}
+
+th {
+    padding: 12px 10px !important;
+    font-size: 11px !important;
+    font-weight: 600 !important;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-bottom: 1px solid #e0e8eb !important;
+}
+
+/* TORRENT ROWS */
+tbody tr,
+tr:nth-child(odd),
+tr:nth-child(even) {
+    background: #ffffff !important;
+    color: #344854 !important;
+}
+
+/* ROW SEPARATORS */
+td {
+    padding: 10px 8px !important;
+    border-bottom: 1px solid #edf1f3 !important;
+    border-left: none !important;
+    border-right: none !important;
+    color: #344854 !important;
+}
+
+/* HOVER EFFECT */
+tbody tr:hover {
+    background: #f4f9fa !important;
+}
+
+/* TORRENT TITLES */
+a {
+    color: #344f5e;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #168b9a;
+    text-decoration: none;
+}
+
+/* SECONDARY INFORMATION */
+small,
+.small,
+.sub,
+.description {
+    color: #91a1aa !important;
+    font-size: 11px;
+}
+
+/* INPUT FIELDS */
+input,
+select,
+textarea {
+    background: #ffffff !important;
+    color: #344854 !important;
+    border: 1px solid #dce5e8 !important;
+    border-radius: 6px !important;
+    padding: 7px;
+}
+
+/* BUTTONS */
+button,
+input[type="submit"],
+input[type="button"] {
+    background: #ffffff;
+    color: #405663;
+    border: 1px solid #dce5e8;
+    border-radius: 6px;
+    padding: 7px 12px;
+    cursor: pointer;
+}
+
+/* BUTTON HOVER */
+button:hover,
+input[type="submit"]:hover {
+    background: #edf6f3;
+}
+
+/* GREEN DOWNLOAD BUTTONS */
+a[href*="download"] {
+    background: #e2f5eb !important;
+    color: #16845a !important;
+    border-radius: 6px;
+    padding: 6px 9px;
+}
+
+/* PAGINATION */
+.pagination a,
+.pager a {
+    background: #ffffff;
+    color: #405663;
+    border: 1px solid #e0e8eb;
+    border-radius: 5px;
+    padding: 6px 10px;
+}
+
+/* ACTIVE PAGE */
+.pagination .active,
+.pager .active {
+    background: #bc4e12 !important;
+    color: #ffffff !important;
+}
+
+/* REMOVE DARK BACKGROUNDS */
+.wrapper,
+#wrapper {
+    background: transparent !important;
+}
+
+/* SMOOTHER APPEARANCE */
+table,
+button,
+input,
+select {
+    box-shadow: 0 1px 3px rgba(35, 60, 70, 0.04);
+}
