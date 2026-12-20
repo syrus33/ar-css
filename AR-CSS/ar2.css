@@ -1470,3 +1470,32 @@ table.torrent_table td.center { margin-bottom: 0; }
   #content { padding: 15px 8px; overflow-x: auto; }
   table.torrent_table { min-width: 850px; }
 }
+
+
+/* V4: readable table headings and light header/navigation */
+/* Keep the branded header artwork, but give its surrounding chrome a light finish. */
+#header { background-color: #ffffff; border-radius: 10px; }
+#menu { background: rgba(247,250,251,.97); border: 1px solid #dce6e9; border-radius: 7px; box-sizing: border-box; }
+#menu ul li a, #menu ul li a:hover { color: #344b58; font-weight: bold; }
+#menu ul li a:hover { color: #147c88; }
+#userinfo { background: rgba(247,250,251,.97); color: #344b58; border: 1px solid #dce6e9; border-radius: 7px; box-sizing: border-box; }
+#userinfo a { color: #344b58; }
+#userinfo a:hover { color: #147c88; }
+/* Explicitly cover cells and links: original stylesheet sets white on headings. */
+.head, .head a, .colhead, .colhead a, .colhead_dark, .colhead_dark a,
+tr.colhead, tr.colhead_dark,
+tr.colhead > th, tr.colhead > td,
+tr.colhead_dark > th, tr.colhead_dark > td,
+table.torrent_table tr.colhead > *,
+table.torrent_table tr.colhead_dark > *,
+table.torrent_table .colhead a,
+table.torrent_table .colhead_dark a {
+  color: #344b58 !important;
+}
+.head, .colhead, .colhead_dark,
+tr.colhead > th, tr.colhead > td,
+tr.colhead_dark > th, tr.colhead_dark > td {
+  background-color: #e9f0f3 !important;
+}
+/* Search section headings should also remain legible. */
+.search_form .head, .filter_torrents .head { color: #344b58 !important; }
