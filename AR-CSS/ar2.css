@@ -1499,3 +1499,41 @@ tr.colhead_dark > th, tr.colhead_dark > td {
 }
 /* Search section headings should also remain legible. */
 .search_form .head, .filter_torrents .head { color: #344b58 !important; }
+
+
+/* V5: torrent typography to match the supplied light reference */
+/* Keep typography scoped to results so the header and filters do not shift. */
+table.torrent_table, table#torrent_table.torrent_table {
+  font-family: Arial, Helvetica, sans-serif !important;
+  font-size: 13px !important;
+  font-weight: 400;
+  color: #263f4d;
+}
+table.torrent_table td { font-size: 12px; line-height: 1.4; }
+table.torrent_table td.big_info,
+table.torrent_table td.big_info > a,
+table.torrent_table td.big_info > strong,
+table.torrent_table td.big_info > strong > a,
+table.torrent_table .group_info,
+table.torrent_table .group_info > a {
+  font-family: Arial, Helvetica, sans-serif !important;
+  font-size: 14px !important;
+  font-weight: 400 !important;
+  line-height: 1.45;
+  color: #203e4e;
+}
+/* Genre, release details and secondary descriptions */
+table.torrent_table .tags,
+table.torrent_table .tags a,
+table.torrent_table td.big_info .tags,
+table.torrent_table td.big_info .tags a,
+table.torrent_table td.big_info small {
+  font-family: Arial, Helvetica, sans-serif !important;
+  font-size: 11px !important;
+  font-weight: 400 !important;
+  color: #8299a7 !important;
+}
+/* Numeric columns remain legible and compact. */
+table.torrent_table td.center { font-size: 12px; }
+table.torrent_table td:nth-last-child(4) { font-weight: 600; }
+/* Do not resize original category icons. */
