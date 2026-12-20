@@ -1435,3 +1435,38 @@ outline: 0;
 #nav_globalinvite a {
 	color: #fff !important;
 }
+
+
+/* WIDER, EASIER-TO-READ TORRENT LIST - V3 */
+/* Widen page content without stretching the original 1022px header art. */
+#wrapper { width: min(1480px, calc(100% - 32px)); margin: 0 auto; }
+#header { width: 1022px; max-width: 100%; margin: 0 auto; }
+#content { width: 100%; box-sizing: border-box; padding: 30px 18px; }
+#footer { margin: 0 auto; }
+.thin, .widethin { width: 100% !important; box-sizing: border-box; }
+/* Only enlarge the torrent results table, not search/filter form tables. */
+table.torrent_table, table#torrent_table.torrent_table {
+  width: 100%; border: 1px solid #dbe5e9; border-collapse: separate;
+  border-spacing: 0; border-radius: 9px; overflow: hidden;
+  background: #fff; font-size: 12px;
+}
+table.torrent_table td { padding: 13px 10px; border-bottom: 1px solid #e5ecef; line-height: 1.4; }
+table.torrent_table tr { border: 0; background: #fff; }
+table.torrent_table tr:hover:not(.colhead):not(.colhead_dark) { background: #f4f9fa; }
+table.torrent_table .colhead, table.torrent_table .colhead_dark {
+  background: #f2f6f7; color: #647b86;
+}
+table.torrent_table .colhead td, table.torrent_table .colhead_dark td,
+table.torrent_table .colhead th, table.torrent_table .colhead_dark th {
+  padding: 11px 10px; font-size: 10px; letter-spacing: .035em;
+}
+table.torrent_table td.big_info { text-align: left; line-height: 1.5; }
+table.torrent_table td.big_info a { color: #254657; }
+table.torrent_table .tags { font-size: 11px; color: #8196a1; }
+table.torrent_table td.center { margin-bottom: 0; }
+/* Keep the native category icons and download links intact. */
+@media (max-width: 900px) {
+  #wrapper { width: 100%; }
+  #content { padding: 15px 8px; overflow-x: auto; }
+  table.torrent_table { min-width: 850px; }
+}
