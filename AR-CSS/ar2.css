@@ -14,7 +14,7 @@ html {
 }
 
 body {
-	background-color: #3d3b3e;
+	background-color: #edf3f4;
 	font-family: Tahoma, Arial, Helvetica, sans-serif;
 	font-size: 8pt;
 	margin: 4px 4px 4px 4px;
@@ -166,7 +166,7 @@ ul.thin li {
 }
 
 #content {
-	background: #d9d8d2 url('https://raw.githubusercontent.com/syrus33/ar-css/master/AR-CSS/images/content.png') repeat-y;
+	background: #edf3f4;
 	width: 1022px;
 	overflow: auto;
 	padding: 30px 0;
@@ -194,7 +194,7 @@ ul.thin li {
 }
 
 #wrapper, #validcode {
-    background-color: #3d3b3e;
+    background-color: #edf3f4;
 }
 
 #validcode {
@@ -680,7 +680,7 @@ p.min_padding {
 
 #index .sidebar .pad {
 	padding: 9px;
-	border: 1px solid #686765;
+	border: 1px solid #dce5e9;
 }
 
 .vertical_space {
@@ -692,31 +692,31 @@ p.min_padding {
 }
 
 #index .pad {
-	border: 1px solid #686765;
+	border: 1px solid #dce5e9;
 }
 
 .box {
 	font-size: 8pt;
-	background-color: #e4e3e1;
-	border: 1px solid #686765;
+	background-color: #ffffff;
+	border: 1px solid #dce5e9;
 }
 
 .box2 {
 	font-size: 8pt;
-	background-color: #e4e3e1;
-	border: 1px solid #686765;
+	background-color: #ffffff;
+	border: 1px solid #dce5e9;
 	margin-bottom: 10px;
 }
 
 .box_seedbox {
 	font-size: 8pt;
-	background-color: #e4e3e1;
-	border: 1px solid #686765;
+	background-color: #ffffff;
+	border: 1px solid #dce5e9;
 }
 .box_renew {
 	font-size: 8pt;
-	background-color: #e4e3e1;
-	border: 1px solid #686765;
+	background-color: #ffffff;
+	border: 1px solid #dce5e9;
 }
 .renew_methods {
 	border: 3px solid #686765;
@@ -735,7 +735,7 @@ p.min_padding {
 	color: #FFF;
 }
 .renew_methods h1 span {
-	background-color: #e4e3e1;
+	background-color: #ffffff;
 }
 .renew_options {
 	margin-top: -8px;
@@ -758,7 +758,7 @@ p.min_padding {
 }
 
 .head {
-	background:	#2b292c; border: 0px solid #000000; color: #ffffff; padding: 7px;
+	background:	#f2f6f7; border: 0px solid #000000; color: #ffffff; padding: 7px;
 }
 .head a {
 	color: #fff;
@@ -822,7 +822,7 @@ span.last_poster {
 }
 
 #index  ul.stats.nobullet {
-	border: 1px solid #686765;
+	border: 1px solid #dce5e9;
 	background: #3a3d3d;
 	color: #c0c0c0;
 }
@@ -858,7 +858,7 @@ hr.perms {
 
 
 #ft_container {
-	background: #e4e3e1;
+	background: #ffffff;
 }
 
 
@@ -868,12 +868,12 @@ table {
 	border-collapse: collapse;
 	border: 0px solid #303030;
     padding: 5px;
-    background: #e4e3e1;
+    background: #ffffff;
     width: 100%;
 }
 
 tr {
-	background: #e4e3e1; border: 1px solid #696866; color: #000000;
+	background: #ffffff; border: 1px solid #e5ecef; color: #344b58;
 }
 
 tr.rowa {
@@ -889,7 +889,7 @@ td, th {
 }
 
 #index .head, #index .colhead {
-	background: #d9d8d4;
+	background: #f2f6f7;
 	color: #e82d3f;
 }
 #index .colhead_dark a {
@@ -897,8 +897,8 @@ td, th {
 }
 
 .colhead {
-	background:	#2b292c;
-	border: 1px solid #696866;
+	background:	#f2f6f7;
+	border: 1px solid #e5ecef;
 	color: #ffffff;
 	padding: 5px;
 	height: 25px;
@@ -921,7 +921,7 @@ td.colhead,.colhead td, .colhead th {
 }
 
 .colhead_dark {
-	background:	#2b292c;
+	background:	#f2f6f7;
 	color: #e4e3e2;
 }
 
@@ -1107,7 +1107,7 @@ strong.torrent_label.tl_free {
     /* background: #318e39; */
     padding: 1px 3px;
     border-radius: .145em;
-    color: #000000;
+    color: #344b58;
     font-weight: 400;
 }
 
@@ -1435,44 +1435,3 @@ outline: 0;
 #nav_globalinvite a {
 	color: #fff !important;
 }
-
-
-/* LIGHT THEME V2: COLOUR-ONLY OVERRIDES.
-   Original layout, header, navigation, sizes and icon paths retained. */
-html, body { background-color: #edf3f4; color: #344b58; }
-#wrapper, #validcode { background-color: #edf3f4; }
-/* Remove only the old content background texture, not its sizing. */
-#content { background: #edf3f4; }
-#footer { color: #526a75; }
-a { color: #365464; }
-a:hover { color: #138b92; }
-/* Header text stays light against the original graphical header. */
-#menu ul li a, #menu ul li a:hover, #userinfo, #userinfo a { color: #fff; }
-.box, .box2, .box_seedbox, .box_renew, #ft_container {
-  background-color: #fff; border-color: #dce5e9;
-}
-.box, .box2, .box_seedbox, .box_renew { border-radius: 6px; }
-.head, .colhead, .colhead_dark {
-  background: #f2f6f7; color: #617985; border-color: #dce5e9;
-}
-.head a, .colhead a, .colhead_dark a { color: #425d6b; }
-#index .head, #index .colhead { background: #f2f6f7; color: #617985; }
-#index .colhead_dark a { color: #425d6b; }
-table { background: #fff; border-color: #dce5e9; }
-tr, tr.rowa, tr.rowb { background: #fff; color: #344b58; border-color: #e5ecef; }
-td, th { border-color: #e5ecef; }
-.torrent_table tr.group, .torrent_table tr.group_torrent, .torrent_table tr.torrent { background: #fff; }
-.torrent_table tr:hover:not(.colhead):not(.colhead_dark) { background: #f3f9fa; }
-.torrent_table td { border-bottom: 1px solid #e9eff1; }
-.torrent_table .tags, .tags, .tags a { color: #83959f; }
-strong.torrent_label.tl_free { background: #fff3d9; color: #9d6618; border-radius: 3px; padding: 1px 3px; }
-strong.torrent_label.tl_notice { background: #fff3d9; color: #9d6618; }
-strong.torrent_label.tl_snatched { background: #e0f3e9; color: #18875b; }
-input[type="text"], textarea, select { background: #fff; border-color: #d5e1e5; color: #344b58; border-radius: 4px; }
-input[type="button"], input[type="submit"] { background: #fff; border-color: #d5e1e5; color: #344b58; }
-#index ul.stats.nobullet, #content > div > div.sidebar > div:nth-child(3) > div.pad {
-  background: #fff; color: #344b58; border-color: #dce5e9;
-}
-#index ul.stats.nobullet a { color: #365464; }
-blockquote { border-left-color: #a7c8c7; }
-.autocomplete-suggestions { background: #fff; }
